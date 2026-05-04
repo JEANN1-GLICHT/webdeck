@@ -1,0 +1,115 @@
+{
+  "deck": {
+    "title": "WebDeck",
+    "columns": 3,
+    "theme": "dark"
+  },
+  "buttons": [
+    {
+      "id": "btn-calculator",
+      "label": "Calculadora",
+      "icon": "🧮",
+      "color": "#00d4ff",
+      "action": {
+        "type": "launch",
+        "windows": "calc.exe",
+        "mac": "open -a Calculator",
+        "linux": "gnome-calculator"
+      }
+    },
+    {
+      "id": "btn-terminal",
+      "label": "Terminal",
+      "icon": "🖥️",
+      "color": "#00ff88",
+      "action": {
+        "type": "launch",
+        "windows": "start cmd.exe",
+        "mac": "open -a Terminal",
+        "linux": "gnome-terminal"
+      }
+    },
+    {
+      "id": "btn-browser",
+      "label": "Navegador",
+      "icon": "🌐",
+      "color": "#ff6b35",
+      "action": {
+        "type": "launch",
+        "windows": "start https://google.com",
+        "mac": "open https://google.com",
+        "linux": "xdg-open https://google.com"
+      }
+    },
+    {
+      "id": "btn-volume-up",
+      "label": "Vol +",
+      "icon": "🔊",
+      "color": "#a855f7",
+      "action": {
+        "type": "hotkey",
+        "windows": "VK_VOLUME_UP",
+        "mac": "volume_up",
+        "linux": "XF86AudioRaiseVolume"
+      }
+    },
+    {
+      "id": "btn-volume-down",
+      "label": "Vol -",
+      "icon": "🔉",
+      "color": "#a855f7",
+      "action": {
+        "type": "hotkey",
+        "windows": "VK_VOLUME_DOWN",
+        "mac": "volume_down",
+        "linux": "XF86AudioLowerVolume"
+      }
+    },
+    {
+      "id": "btn-mute",
+      "label": "Mute",
+      "icon": "🔇",
+      "color": "#ef4444",
+      "action": {
+        "type": "hotkey",
+        "windows": "VK_VOLUME_MUTE",
+        "mac": "mute",
+        "linux": "XF86AudioMute"
+      }
+    },
+    {
+      "id": "btn-notepad",
+      "label": "Notas",
+      "icon": "📝",
+      "color": "#f59e0b",
+      "action": {
+        "type": "launch",
+        "windows": "notepad.exe",
+        "mac": "open -a TextEdit",
+        "linux": "gedit"
+      }
+    },
+    {
+      "id": "btn-screenshot",
+      "label": "Screenshot",
+      "icon": "📸",
+      "color": "#06b6d4",
+      "action": {
+        "type": "hotkey",
+        "windows": "ctrl+shift+s",
+        "mac": "cmd+shift+4",
+        "linux": "gnome-screenshot -i"
+      }
+    },
+    {
+      "id": "btn-custom",
+      "label": "Personalizar",
+      "icon": "⚙️",
+      "color": "#6b7280",
+      "action": {
+        "type": "custom",
+        "command": "echo 'Edita config.json para cambiar este botón'"
+      }
+    }
+  ]
+}
